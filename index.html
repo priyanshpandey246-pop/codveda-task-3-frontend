@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product title</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="logo" href="#">Product Explorer</a>
+        <span class="header-label">DEMO STORE</span>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <p class="eyebrow">DISCOVER SOMETHING NEW</p>
+            <h1>Explore products</h1>
+            <p class="hero-text">
+                Browse products loaded from a demo API.
+            </p>
+        </section>
+
+        <section class="toolbar" aria-label="Product controls">
+            <input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products" />
+
+            <button id="loadBtn" type="button">Reload products</button>
+        </section>
+
+        <p id="status" role="status" aria-live="polite">
+            Products will appear here.
+        </p>
+
+        <section id="productsGrid" class="products-grid" aria-label="Products"></section>
+
+
+    </main>
+
+    <footer>
+        Demo product data provided by DummyJSON.
+    </footer>
+
+
+
+</body>
+
+</html>
